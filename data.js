@@ -130,7 +130,6 @@ const LESSONS = [
     hours: 10, weight: 3,
     sources: [
       S("Blog", "Stanford", "https://cs229.stanford.edu/"),
-      S("MIT", "Stanford", "https://introtodeeplearning.com/"),
       S("Book", "Hugging Face", "https://huggingface.co/learn/llm-course"),
       S("Harvard", "Stanford", "https://cs50.harvard.edu/ai/")
     ]
@@ -153,8 +152,7 @@ const LESSONS = [
     sources: [
       S("YouTube", "Karpathy", "https://karpathy.ai/zero-to-hero.html"),
       S("GitHub", "Karpathy", "https://github.com/karpathy/nanoGPT"),
-      S("Blog", "Stanford", "https://cs230.stanford.edu/"),
-      S("MIT", "Stanford", "https://introtodeeplearning.com/")
+      S("Blog", "Stanford", "https://cs230.stanford.edu/")
     ]
   },
   {
@@ -517,7 +515,6 @@ const LESSONS = [
     hours: 7, weight: 2,
     sources: [
       S("Paper", "Papers", "https://arxiv.org/abs/2501.12948"),
-      S("MIT", "Stanford", "https://introtodeeplearning.com/"),
       S("GitHub", "NVIDIA", "https://github.com/ggml-org/llama.cpp"),
       S("Google", "Google / DeepMind", "https://github.com/google-gemini/cookbook")
     ]
@@ -787,7 +784,6 @@ const COURSES = [
   { code: "CS329S", ch: "Stanford", cat: "MLOps", title: "Machine Learning Systems Design", desc: "Chip Huyen 主讲：生产数据管线、部署、监控与迭代。", url: "https://stanford-cs329s.github.io/", level: "工程" },
   { code: "CS330", ch: "Stanford", cat: "元学习", title: "Deep Multi-Task and Meta Learning", desc: "小样本适应、迁移学习与通用策略。", url: "https://cs330.stanford.edu/", level: "进阶" },
   { code: "CS336", ch: "Stanford", cat: "预训练", title: "Language Modeling from Scratch", desc: "亲手实现 BPE、Triton 内核、分布式训练、缩放定律与 RL。", url: "https://stanford-cs336.github.io/spring2025/", level: "硬核" },
-  { code: "6.S191", ch: "MIT", cat: "深度学习", title: "Introduction to Deep Learning", desc: "MIT 年度强化课程：神经网络、Transformer、生成模型与实验。", url: "https://introtodeeplearning.com/", level: "入门" },
   { code: "18.06", ch: "MIT", cat: "数学", title: "Linear Algebra (Gilbert Strang)", desc: "为深度学习直觉量身打造的经典线性代数课程。", url: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/", level: "入门" },
   { code: "CS182", ch: "UC Berkeley", cat: "深度学习", title: "Designing, Visualizing and Understanding Deep Neural Networks", desc: "Sergey Levine 深入剖析优化、架构与表征学习。", url: "https://cs182sp21.github.io/", level: "进阶" },
   { code: "CS285", ch: "UC Berkeley", cat: "强化学习", title: "Deep Reinforcement Learning", desc: "Actor-Critic、基于模型的 RL 与控制的黄金标准课程。", url: "https://rail.eecs.berkeley.edu/deeprlcourse/", level: "进阶" },
