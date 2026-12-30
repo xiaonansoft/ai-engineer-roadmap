@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI 工程师 0→100% 免费路线图 · The AI Syllabus</title>
+  <meta name="description" content="从氛围编程到推理系统，9 个阶段、40 节 guided 课程、199+ 官方来源、200 道随堂测验，全部免费、全部可交互。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&family=Noto+Serif+SC:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+
+<!-- ── 顶部导航 ── -->
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand-row">
+      <a class="brand" href="#top">
+        <div class="brand-name">AI 工程师路线图<span class="brand-mark"></span></div>
+        <div class="brand-tag">一份零门槛、全免费的 AI 工程课程地图<br/>FROM ZERO TO FRONTIER</div>
+      </a>
+      <div class="brand-actions">
+        <div class="theme-switch" id="themeSwitch" role="group" aria-label="切换视觉主题">
+          <span class="theme-label" id="themeLabel">星图蓝图</span>
+          <button type="button" data-set-theme="blueprint" title="星图蓝图 · 深色科技" style="--sw-bg:#0d1728;--sw-ac:#38e1d0"></button>
+          <button type="button" data-set-theme="paper" title="宣纸朱印 · 编辑杂志" style="--sw-bg:#f5f3ee;--sw-ac:#c4161c"></button>
+          <button type="button" data-set-theme="porcelain" title="青瓷书院 · 宋体学院" style="--sw-bg:#f3f6fb;--sw-ac:#2d55c6"></button>
+        </div>
+        <button class="btn" id="outlineBtn" title="打开课程目录">
+          <span>⌕</span> 全部大纲 <kbd>⌘K</kbd>
+        </button>
+        <button class="btn btn-red" id="startTopBtn">立即开始 <span>→</span></button>
+      </div>
+    </div>
+    <nav class="nav-row">
+      <div class="nav-links">
+        <a href="#top" class="active">首页</a>
+        <a href="#roadmap">0 → 100% 路线图</a>
+        <a href="#labs">交互实验室</a>
+        <a href="#courses">课程与论文</a>
+        <a href="#legends">前沿人物</a>
+        <a href="#vault">GitHub 资源库</a>
+      </div>
+      <div class="curated"><span class="avatar">A</span> 全站免费 · 进度保存在本地</div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ── 首屏 ── -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-left">
+        <div>
+          <div class="hero-kicker kicker-red kicker"><span>精选课程体系</span><span class="dash"></span><span>0% → 100%</span></div>
+          <h1 class="display">从零到前沿：<br/>完整 <em>AI 工程</em><br/>学习路线图</h1>
+          <p class="hero-sub">用斯坦福、MIT、Anthropic、OpenAI 与 DeepMind 的公开课程，按 9 个阶段、40 节课走完从「第一个可上线应用」到「推理系统」的全过程。没有付费墙，也没有空话。</p>
+          <div class="hero-cta">
+            <a href="#roadmap" class="btn btn-dark">查看 0→100% 路线 <span>→</span></a>
+            <button class="btn" id="heroQuizBtn">随机来一道 5 题小测</button>
+          </div>
+        </div>
+        <div class="stats">
+          <div><div class="stat-num">9</div><div class="stat-label">掌握阶段</div></div>
+          <div><div class="stat-num">40</div><div class="stat-label">精编课程</div></div>
+          <div><div class="stat-num red">199+</div><div class="stat-label">官方来源</div></div>
+          <div><div class="stat-num">125</div><div class="stat-label">精编测验题</div></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="issue">ISSUE NO. 01<br/>EDITION 2027</div>
+        <div class="hero-art-visual" role="img" aria-label="九阶等距路线图插画：红色路径从起点攀至终点"></div>
+        <div class="caption">FIG. 01 — THE NINE-STAGE ASCENT</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 滚动字带 ── -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+
+  <!-- ── 路线图 ── -->
+  <section class="section" id="roadmap">
+    <div class="wrap">
+      <div class="roadmap-intro">
+        <div>
+          <div class="kicker kicker-red">THE 0% → 100% MASTERY ROADMAP <span style="color:var(--muted)">— 9 阶段 · 40 课 · ~404h</span></div>
+          <h2 class="display section-title">Your Path From Zero to Frontier</h2>
+          <p class="section-sub">每节课附带官方资料、预计耗时与 5 题随堂测验。答对 4 题即通过，掌握度与收藏自动保存在浏览器本地，刷新不丢。</p>
+          <div style="margin-top:18px" id="resetWrap"></div>
+        </div>
+        <div class="mastery-card" id="masteryCard"></div>
+      </div>
+
+      <div class="controls">
+        <div class="controls-top">
+          <div class="seg" id="viewToggle">
+            <button data-view="map" class="active">▦ 视觉地图</button>
+            <button data-view="index">☰ 编辑目录</button>
+          </div>
+          <div class="filters" id="filters"></div>
+        </div>
+        <div class="filters" id="extraFilters"></div>
+      </div>
+
+      <div class="station-card" id="stationCard">
+        <div class="station-head">
+          <span class="kicker kicker-red">INTERACTIVE 0 → 100% ROUTE · 点击任意站点跳转</span>
+          <span>00 VIBE CODING → 0% → 12% → 25% → 40% → 56% → 70% → 84% → 93% → 100%</span>
+        </div>
+        <div class="station-track" id="stationTrack"></div>
+      </div>
+
+      <div id="tierContainer"></div>
+    </div>
+  </section>
+
+  <!-- ── 交互实验室 ── -->
+  <section class="section" id="labs">
+    <div class="wrap">
+      <div class="labs-layout">
+        <div>
+          <div class="kicker kicker-red">4 INTERACTIVE ENGINEERING LABS <span style="color:var(--muted)">— 全部免费开放</span></div>
+          <h2 class="display section-title">Hands-On Systems Simulators</h2>
+          <p class="section-sub">直接在浏览器里调参数、看曲线：注意力矩阵、API 成本、检索排序与采样分布。把抽象概念变成可以动手拨动的旋钮。</p>
+        </div>
+        <div class="labs-photo"><div class="photo-label">COMPUTE · MEMORY · LATENCY<br/>INTERACTIVE INSTRUMENTS</div></div>
+      </div>
+      <div class="lab-tabs" id="labTabs"></div>
+      <div class="lab-panel" id="labPanel"></div>
+    </div>
+  </section>
+
+  <!-- ── 课程与论文索引 ── -->
+  <section class="section" id="courses">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker kicker-red">THE SOURCE INDEX <span style="color:var(--muted)">— 免费公开课与必读论文</span></div>
+          <h2 class="display section-title">直接跳转任意课程或论文</h2>
+        </div>
+        <div class="kicker" id="courseCount"></div>
+      </div>
+      <div class="index-toolbar">
+        <input class="search-input" id="courseSearch" type="search" placeholder="搜索课程编号、名称或主题，例如 CS336 / RAG…" />
+        <div class="filters" id="courseCats"></div>
+      </div>
+      <div class="card-grid" id="courseGrid"></div>
+
+      <div class="split-section">
+        <div>
+          <div class="kicker kicker-red">EDITOR'S PICKS <span style="color:var(--muted)">— 编者精选</span></div>
+          <div class="pick-list" id="picksList"></div>
+        </div>
+        <div>
+          <div class="kicker" style="display:flex;justify-content:space-between"><span>THE ESSENTIAL CANON</span><span>01—05</span></div>
+          <div class="canon-list" id="canonList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 前沿人物 ── -->
+  <section class="section" id="legends">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker kicker-red">PRIMARY VOICES · 22 BUILDERS</div>
+          <h2 class="display section-title">向塑造现代 AI 的人直接学习</h2>
+          <p class="section-sub">他们的公开演讲、论文、技术博客与开源仓库，是这个领域最一手的学习材料。</p>
+        </div>
+        <div class="filters" id="legendFilters"></div>
+      </div>
+      <div class="legend-grid" id="legendGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── GitHub 资源库 ── -->
+  <section class="section" id="vault">
+    <div class="wrap">
+      <div class="vault-banner">
+        <div>
+          <div class="kicker">OPEN SOURCE · 20 REPOS</div>
+          <h2 class="display">Intelligence in Motion</h2>
+          <p>从 nanoGPT、llm.c 到 vLLM、anthropic-cookbook：按「能跑、能读、能拆」的标准筛选的开源仓库清单。</p>
+        </div>
+        <a href="https://github.com/topics/llm" target="_blank" rel="noopener" class="btn btn-red">探索更多开源项目 ↗</a>
+      </div>
+      <div class="index-toolbar">
+        <input class="search-input" id="repoSearch" type="search" placeholder="搜索仓库名或关键词…" />
+        <div class="kicker" id="repoCount"></div>
+      </div>
+      <div class="repo-grid" id="repoGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <div>
+    <div class="brand-name" style="font-size:19px">AI 工程师路线图<span class="brand-mark"></span></div>
+    <p class="footer-note">全部内容基于公开课程、论文与开源资料整理，所有学习进度与收藏仅保存在你的浏览器本地，不上传、不追踪。站点为独立制作的中文同类学习导航。</p>
+  </div>
+  <div class="footer-links">
+    <a href="#roadmap">路线图</a>
+    <a href="#labs">实验室</a>
+    <a href="#courses">课程索引</a>
+    <a href="#vault">资源库</a>
+  </div>
+</footer>
+
+<!-- ── 底部快捷坞 ── -->
+<div class="dock" id="dock">
+  <button data-jump="#top" title="回到顶部">↑</button>
+  <button data-jump="#roadmap" title="路线图">▦</button>
+  <button data-jump="#labs" title="实验室">⚗</button>
+  <button data-jump="#courses" title="课程索引">▤</button>
+  <button data-jump="#legends" title="前沿人物">◉</button>
+  <button data-jump="#vault" title="开源仓库">⌘</button>
+  <button id="dockPalette" title="课程目录 (⌘K)">⌕</button>
+  <button class="dock-progress" id="dockProgress" title="当前掌握度">0%</button>
+</div>
+
+<!-- ── 课程详情 / 测验弹窗 ── -->
+<div class="overlay" id="lessonOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <div>
+        <div class="kicker kicker-red" id="modalKicker"></div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+      </div>
+      <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- ── ⌘K 目录 ── -->
+<div class="palette" id="palette">
+  <input id="paletteInput" type="search" placeholder="搜索 40 节课的编号或标题…" autocomplete="off" />
+  <div class="palette-list" id="paletteList"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
